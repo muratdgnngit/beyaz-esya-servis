@@ -56,16 +56,16 @@ a { color: var(--blue); }
 .brand { display: flex; align-items: center; gap: .9rem; text-decoration: none; margin-right: auto; }
 
 .header-map {
-  display: flex; flex-direction: column; align-items: center; gap: .25rem;
-  flex: none; padding: .5rem .55rem; border-radius: 12px; text-decoration: none;
+  display: flex; flex-direction: column; align-items: center; gap: .12rem;
+  flex: none; padding: .28rem .32rem; border-radius: 9px; text-decoration: none;
   border: 1px solid var(--line); background: var(--grey);
   transition: background .14s ease, transform .14s ease;
 }
 .header-map:hover { background: var(--blue-light); transform: translateY(-1px); }
-.header-map .pin { width: 28px; height: 28px; }
-.header-map .pin svg { width: 16px; height: 16px; }
+.header-map .pin { width: 15px; height: 15px; box-shadow: none; }
+.header-map .pin svg { width: 9px; height: 9px; }
 .header-map-text {
-  font-size: .68rem; font-weight: 700; letter-spacing: .05em;
+  font-size: .52rem; font-weight: 700; letter-spacing: .04em;
   text-transform: uppercase; color: var(--muted);
 }
 .brand-logo { width: 78px; height: 78px; flex: none; object-fit: contain; }
