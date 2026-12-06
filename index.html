@@ -623,11 +623,37 @@
       <div class="hero-card">
         <img class="hero-logo" src="/images/logo.png" width="150" height="150"
              alt="Alp Soğutma Beyaz Eşya Teknik Servisi" fetchpriority="high" decoding="async">
-        <div class="hero-card-row"><span class="dot"></span> Çamaşır Makinesi</div>
-        <div class="hero-card-row"><span class="dot"></span> Buzdolabı</div>
-        <div class="hero-card-row"><span class="dot"></span> Bulaşık Makinesi</div>
-        <div class="hero-card-row"><span class="dot"></span> Fırın · Kombi · Klima</div>
-        <div class="hero-card-foot">Tüm markalara teknik servis</div>
+        <p class="hero-card-label">Servis verdiğimiz cihazlar</p>
+        <ul class="device-grid">
+          <li>
+            <span class="device-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><circle cx="12" cy="14" r="4.5"/><circle cx="12" cy="14" r="1.6"/><path d="M7 6h3"/></svg></span>
+            Çamaşır Makinesi
+          </li>
+          <li>
+            <span class="device-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M5 9.5h14"/><path d="M8 5.5v2M8 12.5v3"/></svg></span>
+            Buzdolabı
+          </li>
+          <li>
+            <span class="device-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3" width="17" height="18" rx="2.5"/><path d="M3.5 8h17"/><circle cx="12" cy="14.5" r="3.4"/></svg></span>
+            Bulaşık Makinesi
+          </li>
+          <li>
+            <span class="device-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M3.5 9h17"/><rect x="7" y="12" width="10" height="6" rx="1.2"/><circle cx="7" cy="6.2" r=".9"/><circle cx="10.5" cy="6.2" r=".9"/></svg></span>
+            Fırın
+          </li>
+          <li>
+            <span class="device-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="3.5" width="16" height="12" rx="2.5"/><path d="M8 7.5h8M8 11h4"/><path d="M8.5 15.5v3M15.5 15.5v3"/></svg></span>
+            Kombi
+          </li>
+          <li>
+            <span class="device-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="5" width="19" height="8" rx="2.5"/><path d="M6 9.5h12"/><path d="M8 16.5c0 1.4 1 2 2.5 2M15 16c0 1.8-1.2 2.6-3 2.6"/></svg></span>
+            Klima
+          </li>
+        </ul>
+        <p class="hero-card-foot">
+          <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+          Tüm markalara teknik servis
+        </p>
       </div>
     </div>
   </section>
@@ -917,7 +943,6 @@
 </div>
 
 <script>
-  });
   document.getElementById('yil').textContent = new Date().getFullYear();
 
   document.getElementById('map-load').addEventListener('click', function () {
