@@ -112,12 +112,19 @@ img { max-width: 100%; }
 .hero-bg {
   position: absolute; inset: 0; z-index: -2;
   background-image: url("/images/hero-teknisyen.webp");
-  background-size: cover; background-position: 62% 50%;
+  background-size: cover; background-position: 55% 15%;
 }
 .hero::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
-  background:
-    linear-gradient(100deg, var(--navy-900) 0%, rgba(6, 26, 49, .95) 42%, rgba(8, 34, 62, .72) 68%, rgba(10, 39, 68, .45) 100%);
+  background: linear-gradient(178deg, rgba(6, 26, 49, .9) 0%, rgba(6, 26, 49, .84) 45%, rgba(6, 26, 49, .94) 100%);
+}
+
+@media (min-width: 900px) {
+  .hero-bg { left: 47%; background-position: 50% 12%; }
+  .hero::before {
+    background:
+      linear-gradient(95deg, var(--navy-900) 0%, var(--navy-900) 44%, rgba(6, 26, 49, .8) 55%, rgba(6, 26, 49, .18) 74%, rgba(6, 26, 49, .06) 100%);
+  }
 }
 
 .hero-inner { display: grid; gap: 2rem; }
@@ -257,6 +264,10 @@ img { max-width: 100%; }
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover; display: block;
 }
+.service-photo.is-product {
+  background: linear-gradient(160deg, #fbfdff, #eef4fc);
+}
+.service-photo.is-product img { object-fit: contain; padding: .55rem; }
 .service-body { display: flex; align-items: center; gap: .85rem; padding: .95rem 1.05rem; flex: 1; min-width: 0; }
 .service-icon {
   display: grid; place-items: center; flex: none; width: 44px; height: 44px;
