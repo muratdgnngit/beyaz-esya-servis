@@ -12,9 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Deploy
-        uses: cloudflare/pages-action@v1
+        uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: beyaz-esya-servis
-          directory: .
+          command: pages deploy . --project-name=beyaz-esya-servis
