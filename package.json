@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@lenso/tokens": "^0.12.1",
+    "@lenso/ui": "^0.12.1"
+  }
+}
