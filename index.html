@@ -69,7 +69,13 @@
       ],
       "@id": "https://beyaz-esya-servis.pages.dev/#business",
       "name": "Alp Soğutma",
-      "alternateName": "Alp Soğutma Beyaz Eşya Teknik Servisi",
+      "alternateName": [
+        "Alp Soğutma Teknik Servis",
+        "Alp Soğutma Beyaz Eşya Teknik Servisi"
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/iiUodZL8hPP31zNT6"
+      ],
       "image": "https://beyaz-esya-servis.pages.dev/images/logo.png",
       "logo": "https://beyaz-esya-servis.pages.dev/images/logo.png",
       "description": "Alp Soğutma, Giresun’un Espiye ilçesinde faaliyet gösteren bağımsız bir beyaz eşya teknik servisidir. Çamaşır makinesi, bulaşık makinesi, kurutma makinesi, buzdolabı ve fırın tamiri, kombi bakımı, klima bakım ve montajı, küçük ev aletleri tamiri ile ikinci el beyaz eşya alım satımı yapar. Espiye, Tirebolu, Yağlıdere ve Güce ilçelerine eve servis verir.",
@@ -84,7 +90,12 @@
         "addressRegion": "Giresun",
         "addressCountry": "TR"
       },
-      "hasMap": "https://www.google.com/maps/search/?api=1&query=Gazi+Mustafa+Kemal+Cad.+%C5%9Eehit+Ferhat+%C3%87apur+Sokak+No%3A+5%2F7+Espiye+Giresun",
+      "hasMap": "https://maps.app.goo.gl/iiUodZL8hPP31zNT6",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.9477989,
+        "longitude": 38.7117191
+      },
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
@@ -597,7 +608,7 @@
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 15.5c-1.2 0-2.4-.2-3.6-.6a1 1 0 0 0-1 .2l-2.2 2.2a15.1 15.1 0 0 1-6.6-6.6l2.2-2.2a1 1 0 0 0 .2-1c-.4-1.2-.6-2.4-.6-3.6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1A17 17 0 0 0 20 21a1 1 0 0 0 1-1v-3.5a1 1 0 0 0-1-1z"/></svg>
         0536 545 81 23
       </a>
-      <a class="header-map" href="https://www.google.com/maps/search/?api=1&amp;query=Gazi+Mustafa+Kemal+Cad.+%C5%9Eehit+Ferhat+%C3%87apur+Sokak+No%3A+5%2F7+Espiye+Giresun"
+      <a class="header-map" href="https://maps.app.goo.gl/iiUodZL8hPP31zNT6"
          target="_blank" rel="noopener" aria-label="Alp Soğutma konumunu haritada aç — Espiye / Giresun">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></svg>
       </a>
@@ -927,7 +938,7 @@
               Gazi Mustafa Kemal Cad. Şehit Ferhat Çapur Sokak No: 5/7,<br>
               Hatip Yolu üzeri, Espiye / Giresun
             </address>
-            <a class="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=Gazi+Mustafa+Kemal+Cad.+%C5%9Eehit+Ferhat+%C3%87apur+Sokak+No%3A+5%2F7+Espiye+Giresun" target="_blank" rel="noopener">Yol tarifi al</a>
+            <a class="maps-link" href="https://maps.app.goo.gl/iiUodZL8hPP31zNT6" target="_blank" rel="noopener">Yol tarifi al</a>
           </dd>
 
           <dt>Telefon</dt>
@@ -999,7 +1010,7 @@
   document.getElementById('map-load').addEventListener('click', function () {
     var frame = document.createElement('iframe');
     frame.title = 'Alp Soğutma konumu - Espiye, Giresun';
-    frame.src = 'https://www.google.com/maps?q=Gazi%20Mustafa%20Kemal%20Cad.%20%C5%9Eehit%20Ferhat%20%C3%87apur%20Sokak%20No%3A%205%2F7%20Espiye%20Giresun&output=embed';
+    frame.src = 'https://maps.google.com/maps?q=40.9477989,38.7117191&hl=tr&z=17&output=embed';
     frame.referrerPolicy = 'no-referrer-when-downgrade';
     this.replaceWith(frame);
   });
