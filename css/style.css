@@ -196,11 +196,14 @@ img { max-width: 100%; }
 @media (max-width: 600px) {
   .hero-bg {
     background-image:
-      linear-gradient(90deg, rgba(6, 26, 49, .92) 0%, rgba(6, 26, 49, .84) 22%, rgba(6, 26, 49, .35) 52%, transparent 70%),
+      linear-gradient(90deg, rgba(6, 26, 49, .98) 0%, rgba(6, 26, 49, .98) 42%, rgba(6, 26, 49, .85) 50%, rgba(6, 26, 49, .25) 64%, transparent 80%),
+      linear-gradient(180deg, rgba(6, 26, 49, 1) 0%, rgba(6, 26, 49, 1) 5%, rgba(6, 26, 49, .45) 13%, transparent 23%),
+      linear-gradient(0deg, rgba(6, 26, 49, .98) 48%, transparent 68%),
       url("/images/hero-teknisyen.webp");
-    background-size: 100% 100%, auto 115%;
-    background-position: 0 0, calc(100% + 135px) 80%;
+    background-size: 100% 100%, 100% 100%, 100% 100%, auto 35%;
+    background-position: 0 0, 0 0, 0 0, calc(70% + 55px) 23px;
   }
+  .hero::before { background: none; }
   .hero-inner { gap: 1.25rem; }
   .hero h1 { margin-bottom: 0; }
   .hero .lead { margin-bottom: 0; }
@@ -217,8 +220,51 @@ img { max-width: 100%; }
 }
 
 /* Free diagnosis and trust strip */
-.hero-inner > .hero-diagnosis-strip {
-  display: block; width: 100%; max-width: 420px; height: auto;
+.hero-benefits {
+  display: grid; gap: .45rem; width: calc(100% + 1rem); max-width: 420px; margin-left: -.5rem;
+}
+.free-badge {
+  position: relative; isolation: isolate;
+  display: grid; grid-template-columns: 35px minmax(0, 1fr);
+  align-items: center; justify-items: center;
+  min-height: 68px; margin: 0; padding: .4rem .8rem;
+  color: #f8f8f6; text-align: center;
+}
+.free-brush {
+  position: absolute; z-index: -1; inset: 0;
+  width: 100%; height: 100%; color: #f8f8f6;
+}
+.free-check { width: 31px; height: 31px; color: var(--blue-bright); }
+.free-badge-text { display: block; min-width: 0; line-height: 1; }
+.free-badge-text strong {
+  display: block; color: #14283f;
+  font-family: "Dancing Script", cursive; font-size: clamp(1.45rem, 6.6vw, 1.9rem);
+  font-weight: 600; white-space: nowrap;
+}
+.free-swoosh { display: block; width: 88%; height: 8px; margin: .15rem auto 0; color: var(--blue-bright); }
+.trust-grid {
+  list-style: none; margin: 0; padding: 0 .2rem;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem .4rem;
+}
+.trust-grid li {
+  display: grid; grid-template-columns: 22px minmax(0, 1fr);
+  align-items: center; gap: .32rem; min-width: 0; min-height: 48px;
+  padding: .35rem .4rem; border: 1px solid rgba(140, 180, 218, .24);
+  border-radius: 11px; background: rgba(14, 43, 72, .94);
+  color: #fff; font-size: clamp(.58rem, 2.5vw, .76rem);
+  font-weight: 600; line-height: 1.12;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .14);
+}
+.trust-icon { display: grid; place-items: center; width: 22px; height: 22px; color: var(--blue-bright); }
+.trust-icon svg { display: block; width: 100%; height: 100%; }
+.trust-label { display: block; min-width: 0; }
+
+@media (max-width: 380px) {
+  .free-badge { grid-template-columns: 48px minmax(0, 1fr); padding-inline: .5rem; }
+  .free-check { width: 28px; height: 28px; }
+  .trust-grid { gap: .3rem; }
+  .trust-grid li { grid-template-columns: 18px minmax(0, 1fr); gap: .2rem; padding-inline: .25rem; font-size: clamp(.49rem, 2.4vw, .56rem); }
+  .trust-icon { width: 18px; height: 18px; }
 }
 
 .hero-districts {
