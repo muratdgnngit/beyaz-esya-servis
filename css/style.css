@@ -226,7 +226,11 @@ img { max-width: 100%; }
 
 @media (min-width: 900px) {
   .hero { padding: 4.2rem 0 4.6rem; }
-  .hero-inner { max-width: 660px; }
+  .hero-inner > * { max-width: 480px; }
+}
+
+@media (min-width: 1200px) {
+  .hero-inner > * { max-width: 620px; }
 }
 
 /* ---------- Trust strip ---------- */
