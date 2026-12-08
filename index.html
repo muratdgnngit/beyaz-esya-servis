@@ -734,6 +734,10 @@
          target="_blank" rel="noopener" aria-label="Alp Soğutma Instagram sayfasını aç">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none"/></svg>
       </a>
+      <a class="header-map header-youtube" href="https://youtube.com/shorts/wun5i91gMc4?feature=share"
+         target="_blank" rel="noopener" aria-label="Alp Soğutma YouTube videosunu aç">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg>
+      </a>
     </div>
   </div>
 </header>
@@ -803,7 +807,7 @@
           <span class="trust-label">Uzman<br>Teknisyenler</span>
         </li>
         <li>
-          <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.6v18.8"/><path d="M16.5 7.1c-.8-1.4-2.4-2.2-4.5-2.2-2.6 0-4.3 1.3-4.3 3.1 0 4.5 9.2 2.4 9.2 7.1 0 2-1.9 3.3-4.9 3.3-2.4 0-4.2-.9-5-2.5"/></svg></span>
+          <span class="trust-icon lira-symbol" aria-hidden="true">₺</span>
           <span class="trust-label">Uygun<br>Fiyat</span>
         </li>
         <li>
@@ -1117,7 +1121,7 @@
               GMK Cad, Şht. Ferhat Çopur Sk. No 4,<br>
               28600 Espiye / Giresun
             </address>
-            <a class="maps-link" href="https://maps.app.goo.gl/iiUodZL8hPP31zNT6" target="_blank" rel="noopener">Yol tarifi al</a>
+            <a class="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=40.9477989%2C38.7117191" target="_blank" rel="noopener">Yol tarifi al</a>
           </dd>
 
           <dt>Telefon</dt>
@@ -1135,13 +1139,14 @@
       </div>
 
       <div class="contact-map">
-        <button type="button" class="map-load" id="map-load">
+        <a class="map-load" href="https://www.google.com/maps/search/?api=1&amp;query=40.9477989%2C38.7117191"
+           target="_blank" rel="noopener" aria-label="Alp Soğutma konumunu Google Haritalar'da aç">
           <span class="map-pin" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
           </span>
           <strong>Haritada göster</strong>
           <small>GMK Cad, Şht. Ferhat Çopur Sk. No 4 — Espiye / Giresun</small>
-        </button>
+        </a>
       </div>
     </div>
   </section>
@@ -1188,14 +1193,6 @@
 
 <script>
   document.getElementById('yil').textContent = new Date().getFullYear();
-
-  document.getElementById('map-load').addEventListener('click', function () {
-    var frame = document.createElement('iframe');
-    frame.title = 'Alp Soğutma konumu - Espiye, Giresun';
-    frame.src = 'https://maps.google.com/maps?q=40.9477989,38.7117191&hl=tr&z=17&output=embed';
-    frame.referrerPolicy = 'no-referrer-when-downgrade';
-    this.replaceWith(frame);
-  });
 </script>
 
 </body>

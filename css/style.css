@@ -115,34 +115,35 @@ img { max-width: 100%; }
   background: linear-gradient(135deg, #f9ce34, #ee2a7b 55%, #6228d7);
   border-color: transparent;
 }
+.header-youtube:hover { background: #ff0033; border-color: transparent; }
 
 @media (max-width: 600px) {
   .header-inner { gap: .45rem; min-height: 64px; padding: .4rem 0; }
   .brand { gap: .45rem; }
-  .brand-badge { width: 44px; height: 44px; }
+  .brand-badge { width: 40px; height: 40px; }
   .brand-logo { padding: 2px; }
   .brand-text { gap: .12rem; }
-  .brand-text strong { font-size: .92rem; }
+  .brand-text strong { font-size: .88rem; }
   .brand-text small { font-size: .47rem; letter-spacing: .07em; }
   .header-divider { height: 30px; }
-  .header-actions { gap: .3rem; }
-  .header-call { padding: .4rem .6rem; font-size: .74rem; gap: .28rem; }
-  .header-call svg { width: 14px; height: 14px; }
-  .header-map { width: 27px; height: 27px; }
-  .header-map svg { width: 13px; height: 13px; }
+  .header-actions { gap: .22rem; }
+  .header-call { padding: .35rem .45rem; font-size: .7rem; gap: .22rem; }
+  .header-call svg { width: 13px; height: 13px; }
+  .header-map { width: 25px; height: 25px; }
+  .header-map svg { width: 12px; height: 12px; }
 }
 
 @media (max-width: 380px) {
-  .header-inner { gap: .25rem; }
-  .brand { gap: .3rem; }
-  .brand-badge { width: 38px; height: 38px; }
-  .brand-text strong { font-size: .78rem; }
-  .brand-text small { font-size: .4rem; }
-  .header-actions { gap: .2rem; }
-  .header-call { padding: .35rem .4rem; font-size: .66rem; gap: .2rem; }
-  .header-call svg { width: 12px; height: 12px; }
-  .header-map { width: 24px; height: 24px; }
-  .header-map svg { width: 12px; height: 12px; }
+  .header-inner { gap: .15rem; }
+  .brand { gap: .25rem; }
+  .brand-badge { width: 36px; height: 36px; }
+  .brand-text strong { font-size: .74rem; }
+  .brand-text small { font-size: .38rem; }
+  .header-actions { gap: .12rem; }
+  .header-call { padding: .28rem .3rem; font-size: .6rem; gap: .14rem; }
+  .header-call svg { width: 11px; height: 11px; }
+  .header-map { width: 22px; height: 22px; }
+  .header-map svg { width: 11px; height: 11px; }
 }
 
 /* ---------- Hero ---------- */
@@ -190,24 +191,34 @@ img { max-width: 100%; }
   font-size: .72rem; font-weight: 600; color: #fff; line-height: 1.26;
   display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: .1rem;
 }
-.device-line li svg {
-  width: 21px; height: 21px; margin-bottom: .3rem;
-  color: var(--blue-bright); flex: none;
-}
+.device-line li svg { display: none; }
 .device-line li span { display: block; }
+
+@media (max-width: 600px) {
+  .hero-bg {
+    background-image:
+      linear-gradient(90deg, rgba(6, 26, 49, .92) 0%, rgba(6, 26, 49, .84) 22%, rgba(6, 26, 49, .35) 52%, transparent 70%),
+      url("/images/hero-teknisyen.webp");
+    background-size: 100% 100%, auto 115%;
+    background-position: 0 0, calc(100% + 135px) 80%;
+  }
+  .hero-inner { gap: 1.25rem; }
+  .hero h1 { margin-bottom: 0; }
+  .hero .lead { margin-bottom: 0; }
+  .device-line { grid-template-columns: repeat(3, 1fr); }
+  .device-line li { padding: .65rem .3rem .6rem; font-size: .72rem; }
+  .free-wrap { margin: .3rem 0 0; }
+  .trust-grid { margin: .3rem 0 0; }
+}
 
 @media (max-width: 380px) {
   .free-badge { padding: .7rem 1.1rem .8rem .9rem; gap: .55rem; }
   .free-check { width: 25px; height: 25px; }
-  .device-line { grid-template-columns: repeat(2, 1fr); }
-  .device-line li { font-size: .8rem; }
-  .device-line li svg { width: 23px; height: 23px; }
+  .device-line li { font-size: .68rem; }
 }
 
 @media (min-width: 381px) and (max-width: 600px) {
-  .device-line { grid-template-columns: repeat(2, 1fr); }
-  .device-line li { font-size: .78rem; }
-  .device-line li svg { width: 23px; height: 23px; }
+  .device-line li { font-size: .72rem; }
 }
 
 /* Free diagnosis badge */
@@ -217,7 +228,7 @@ img { max-width: 100%; }
   display: flex; align-items: center; justify-content: center; gap: .7rem;
   width: 100%; max-width: 420px; margin: 0;
   padding: .75rem 1.4rem .85rem;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 86' preserveAspectRatio='none'%3E%3Cpath d='M34 12 62 17 89 9 118 16 145 8 175 14 204 10 231 17 256 9 286 15 312 7 342 14 365 10 395 20 377 31 399 36 378 47 398 55 371 60 389 71 355 65 329 77 299 68 270 78 244 69 214 79 188 68 160 77 135 67 105 74 82 63 55 69 33 60 8 64 24 50 2 45 21 37 4 28 29 29Z' fill='%23ffffff'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 86' preserveAspectRatio='none'%3E%3Cpath d='M24 16 Q52 11 80 14 L96 10 111 15 130 11 147 15 167 10 186 14 207 11 226 15 246 10 268 15 287 11 307 15 328 10 347 15 367 11 393 18 L382 27 399 32 382 39 395 46 378 53 390 62 363 59 344 70 320 64 299 74 275 66 251 75 228 66 205 74 182 66 159 73 136 64 113 71 91 62 70 69 50 61 28 66 35 56 8 56 23 47 2 43 20 35 5 29 28 27Z' fill='%23ffffff'/%3E%3C/svg%3E");
   background-size: 100% 100%; background-repeat: no-repeat;
   filter: drop-shadow(0 10px 22px rgba(0, 0, 0, .35));
   animation: badge-breathe 3s ease-in-out infinite;
@@ -289,6 +300,7 @@ img { max-width: 100%; }
 }
 .trust-icon { display: grid; place-items: center; flex: none; color: var(--blue-bright); }
 .trust-icon svg { width: 19px; height: 19px; }
+.trust-icon.lira-symbol { font-size: 1.1rem; font-weight: 700; line-height: 1; }
 .trust-label { display: block; min-width: 0; }
 
 /* ---------- Sections ---------- */
@@ -449,11 +461,10 @@ img { max-width: 100%; }
   border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line);
   box-shadow: var(--shadow); background: #fff; min-height: 330px;
 }
-.contact-map iframe { display: block; width: 100%; height: 100%; min-height: 330px; border: 0; }
 .map-load {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .35rem;
   width: 100%; min-height: 330px; padding: 1.5rem; cursor: pointer;
-  border: 0; font: inherit; text-align: center; color: var(--navy);
+  border: 0; font: inherit; text-align: center; text-decoration: none; color: var(--navy);
   background:
     repeating-linear-gradient(45deg, transparent, transparent 14px, rgba(22, 104, 214, .05) 14px, rgba(22, 104, 214, .05) 28px),
     var(--blue-light);
