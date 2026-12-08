@@ -153,10 +153,9 @@ img { max-width: 100%; }
 }
 .hero-bg {
   position: absolute; inset: 0; z-index: -2;
-  background-image: url("/images/hero-teknisyen.webp?v=20261208-hero2");
+  background-image: url("/images/hero-alp-sogutma-dukkan.png?v=20261208-storefront");
   background-size: 180% auto; background-position: 20% 0; background-repeat: no-repeat;
 }
-.hero-tagline { display: none; }
 .hero::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background:
@@ -196,12 +195,12 @@ img { max-width: 100%; }
 @media (max-width: 600px) {
   .hero-bg {
     background-image:
-      linear-gradient(90deg, rgba(6, 26, 49, .96) 0%, rgba(6, 26, 49, .86) 32%, rgba(6, 26, 49, .48) 52%, rgba(6, 26, 49, .14) 76%, rgba(6, 26, 49, .08) 100%),
+      linear-gradient(90deg, rgba(6, 26, 49, .72) 0%, rgba(6, 26, 49, .58) 32%, rgba(6, 26, 49, .42) 52%, rgba(6, 26, 49, .16) 76%, rgba(6, 26, 49, .08) 100%),
       linear-gradient(180deg, rgba(6, 26, 49, .42) 0%, rgba(6, 26, 49, .18) 20%, transparent 45%),
       linear-gradient(0deg, rgba(6, 26, 49, .96) 0%, rgba(6, 26, 49, .82) 19%, transparent 52%),
-      url("/images/hero-teknisyen.webp?v=20261208-hero2");
-    background-size: 100% 100%, 100% 100%, 100% 100%, 110% auto;
-    background-position: 0 0, 0 0, 0 0, clamp(70px, 32vw, 120px) -82px;
+      url("/images/hero-alp-sogutma-dukkan.png?v=20261208-storefront");
+    background-size: 100% 100%, 100% 100%, 100% 100%, 100% auto;
+    background-position: 0 0, 0 0, 0 0, center top;
   }
   .hero::before { background: none; }
   .hero { padding-top: 2.5rem; }
@@ -209,16 +208,6 @@ img { max-width: 100%; }
   .hero h1 { margin-bottom: 0; }
   .hero .lead { margin-bottom: 0; }
   .device-line li { padding: .65rem .3rem .6rem; font-size: .72rem; }
-  .hero-tagline {
-    display: block; position: relative; width: max-content; max-width: 100%;
-    margin: 0; padding-bottom: .42rem; color: #fff;
-    font-family: "Dancing Script", cursive; font-size: clamp(1.08rem, 4.8vw, 1.34rem);
-    font-weight: 600; line-height: .94; text-shadow: 0 2px 8px rgba(0, 0, 0, .35);
-  }
-  .hero-tagline::after {
-    content: ""; position: absolute; left: 0; bottom: .1rem; width: 95%; height: 5px;
-    border-bottom: 3px solid var(--blue-bright); border-radius: 50%; transform: rotate(-4deg);
-  }
   .free-badge { width: 86%; justify-self: center; }
 }
 
