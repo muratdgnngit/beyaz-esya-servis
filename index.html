@@ -77,7 +77,13 @@
         "https://maps.app.goo.gl/iiUodZL8hPP31zNT6",
         "https://www.instagram.com/alpsogutmaespiye"
       ],
-      "image": "https://beyaz-esya-servis.pages.dev/images/logo.png",
+      "image": [
+        "https://beyaz-esya-servis.pages.dev/images/logo.png",
+        "https://beyaz-esya-servis.pages.dev/images/galeri/alp-sogutma-espiye-beyaz-esya-servisi-dukkan.webp",
+        "https://beyaz-esya-servis.pages.dev/images/galeri/alp-sogutma-espiye-teknik-servis-girisi.webp",
+        "https://beyaz-esya-servis.pages.dev/images/galeri/alp-sogutma-beyaz-esya-tamir-bakim-tabela.webp",
+        "https://beyaz-esya-servis.pages.dev/images/galeri/alp-sogutma-espiye-vitrin-camasir-makinesi-buzdolabi.webp"
+      ],
       "logo": "https://beyaz-esya-servis.pages.dev/images/logo.png",
       "description": "Alp Soğutma, Giresun’un Espiye ilçesinde faaliyet gösteren bağımsız bir beyaz eşya teknik servisidir. Çamaşır makinesi, bulaşık makinesi, kurutma makinesi, buzdolabı ve fırın tamiri, kombi bakımı, klima bakım ve montajı, küçük ev aletleri tamiri ile ikinci el beyaz eşya alım satımı yapar. Ayrıca soğuk hava deposu ve kasap teşhir dolabı gibi ticari soğutma sistemlerinde montaj, bakım ve onarım hizmeti verir. Espiye, Tirebolu, Yağlıdere ve Güce ilçelerine eve servis verir.",
       "disambiguatingDescription": "Alp Soğutma tüm markalara hizmet veren bağımsız bir teknik servistir; herhangi bir markanın yetkili servisi değildir.",
@@ -204,6 +210,28 @@
           "itemOffered": {
             "@id": "https://beyaz-esya-servis.pages.dev/#service-kasap-dolabi-ticari-sogutma-servisi"
           }
+        }
+      ],
+      "photo": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://beyaz-esya-servis.pages.dev/images/galeri/alp-sogutma-espiye-beyaz-esya-servisi-dukkan.webp",
+          "caption": "Alp Soğutma beyaz eşya teknik servisi dükkânının dış görünümü — Espiye, Giresun"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://beyaz-esya-servis.pages.dev/images/galeri/alp-sogutma-espiye-teknik-servis-girisi.webp",
+          "caption": "Alp Soğutma teknik servis girişi, GMK Caddesi Şht. Ferhat Çopur Sokak, Espiye"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://beyaz-esya-servis.pages.dev/images/galeri/alp-sogutma-beyaz-esya-tamir-bakim-tabela.webp",
+          "caption": "Alp Soğutma Beyaz Eşya Tamir Bakım tabelası ve teknik servis telefon numaraları"
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://beyaz-esya-servis.pages.dev/images/galeri/alp-sogutma-espiye-vitrin-camasir-makinesi-buzdolabi.webp",
+          "caption": "Alp Soğutma vitrininde çamaşır makinesi ve buzdolabı — Espiye beyaz eşya servisi"
         }
       ]
     },
@@ -710,6 +738,20 @@
   </div>
 </header>
 
+<script>
+  (function () {
+    var b = document.querySelector('.brand-badge');
+    if (!b || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var r = b.getBoundingClientRect();
+    if (!r.width) return;
+    var vw = innerWidth, vh = innerHeight;
+    b.style.setProperty('--lx', (vw / 2 - (r.left + r.width / 2)).toFixed(1) + 'px');
+    b.style.setProperty('--ly', (vh / 2 - (r.top + r.height / 2)).toFixed(1) + 'px');
+    b.style.setProperty('--ls', (Math.min(vw, vh) * 0.62 / r.width).toFixed(2));
+    b.classList.add('landing');
+  })();
+</script>
+
 <main id="ana-icerik">
 
   <section class="hero">
@@ -1025,6 +1067,43 @@
           <h3>Güce Beyaz Eşya Servisi</h3>
           <p>Alp Soğutma, Güce ilçesine eve servis verir. Buzdolabı, fırın, kombi ve klima arızaları için Güce'den telefonla veya WhatsApp'tan servis talebi oluşturabilirsiniz.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeri" class="gallery">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow-label">Galeri</p>
+        <h2>Dükkânımız</h2>
+        <p>Alp Soğutma'nın dükkânı Espiye Merkez'de, GMK Caddesi üzerindeki Şht. Ferhat Çopur Sokak'tadır. Cihazınızı doğrudan dükkâna getirebilir, arıza tespitini ücretsiz yaptırabilirsiniz.</p>
+      </header>
+
+      <div class="gallery-grid">
+        <figure>
+          <img src="/images/galeri/alp-sogutma-espiye-beyaz-esya-servisi-dukkan.webp" width="440" height="330"
+               loading="lazy" decoding="async"
+               alt="Alp Soğutma beyaz eşya teknik servisi dükkânının dış görünümü — Espiye, Giresun">
+          <figcaption>Dükkânımızın dış görünümü</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/galeri/alp-sogutma-espiye-teknik-servis-girisi.webp" width="440" height="330"
+               loading="lazy" decoding="async"
+               alt="Alp Soğutma teknik servis girişi, GMK Caddesi Şht. Ferhat Çopur Sokak, Espiye">
+          <figcaption>Servis girişimiz</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/galeri/alp-sogutma-beyaz-esya-tamir-bakim-tabela.webp" width="296" height="222"
+               loading="lazy" decoding="async"
+               alt="Alp Soğutma Beyaz Eşya Tamir Bakım tabelası ve teknik servis telefon numaraları">
+          <figcaption>Tabelamız</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/galeri/alp-sogutma-espiye-vitrin-camasir-makinesi-buzdolabi.webp" width="320" height="240"
+               loading="lazy" decoding="async"
+               alt="Alp Soğutma vitrininde çamaşır makinesi ve buzdolabı — Espiye beyaz eşya servisi">
+          <figcaption>Vitrinimiz</figcaption>
+        </figure>
       </div>
     </div>
   </section>
