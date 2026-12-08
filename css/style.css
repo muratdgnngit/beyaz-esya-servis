@@ -249,10 +249,18 @@ img { max-width: 100%; }
 .free-badge-text { display: block; min-width: 0; line-height: 1; }
 .free-badge-text strong {
   display: block; color: #14283f;
-  font-family: "Dancing Script", cursive; font-size: clamp(1.45rem, 6.6vw, 1.9rem);
-  font-weight: 600; white-space: nowrap;
+  font-family: var(--head); font-size: clamp(.92rem, 4.5vw, 1.2rem);
+  font-weight: 800; letter-spacing: -.025em; white-space: nowrap;
 }
-.free-swoosh { display: block; width: 88%; height: 8px; margin: .15rem auto 0; color: var(--blue-bright); }
+.free-swoosh {
+  display: block; width: 88%; height: 8px; margin: .15rem auto 0;
+  color: var(--blue-bright); transform-origin: center;
+  animation: free-diagnosis-underline 2.4s ease-in-out infinite;
+}
+@keyframes free-diagnosis-underline {
+  0%, 100% { opacity: .72; transform: scaleX(.9); }
+  50% { opacity: 1; transform: scaleX(1); }
+}
 .trust-grid {
   list-style: none; margin: 0; padding: 0 .2rem;
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem .4rem;
@@ -580,5 +588,6 @@ body { padding-bottom: 72px; }
   .service, .cta-btn { transition: none; }
   .hero-districts li,
   .contact-bar a::after, .cb-call svg, .cb-wa svg { animation: none; }
+  .free-swoosh { animation: none; }
   .hero-districts li { opacity: 1; }
 }
