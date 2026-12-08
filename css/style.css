@@ -206,12 +206,9 @@ img { max-width: 100%; }
   .hero .lead { margin-bottom: 0; }
   .device-line { grid-template-columns: repeat(3, 1fr); }
   .device-line li { padding: .65rem .3rem .6rem; font-size: .72rem; }
-  .free-wrap { margin: .3rem 0 0; }
-  .trust-grid { margin: .3rem 0 0; }
 }
 
 @media (max-width: 380px) {
-  .free-badge { padding: .4rem 1.1rem .5rem .9rem; gap: .55rem; }
   .device-line li { font-size: .68rem; }
 }
 
@@ -219,25 +216,11 @@ img { max-width: 100%; }
   .device-line li { font-size: .72rem; }
 }
 
-/* Free diagnosis badge */
-.free-wrap { margin: 1rem 0 0; }
-.free-badge {
-  position: relative;
-  display: flex; align-items: center; justify-content: center; gap: .7rem;
-  width: 100%; max-width: 420px; margin: 0;
-  padding: .4rem 1.4rem .45rem;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 86' preserveAspectRatio='none'%3E%3Cpath d='M21 18 C46 14 65 15 89 12 L104 14 119 10 135 14 151 11 166 14 183 10 199 14 216 11 232 14 249 10 265 14 282 11 298 15 314 10 331 14 349 11 366 15 383 17 L397 21 385 27 399 31 384 36 397 42 382 47 394 52 378 58 386 65 366 62 C342 69 322 64 299 69 L281 66 264 71 247 66 230 72 213 67 196 72 178 66 160 71 143 65 124 72 106 65 88 70 70 64 52 70 35 63 20 67 28 58 8 59 22 51 3 47 19 41 4 35 20 30 7 25Z' fill='%23ffffff'/%3E%3Cpath d='M8 23 1 21 M12 30 3 29 M10 53 1 56 M20 63 7 68 M387 19 399 16 M388 25 400 23 M390 57 399 62 M376 66 390 71' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
-  background-size: 100% 100%; background-repeat: no-repeat;
-  filter: drop-shadow(0 5px 12px rgba(0, 0, 0, .2));
+/* Free diagnosis and trust strip */
+.hero-inner > .hero-diagnosis-strip {
+  display: block; width: 100%; max-width: 420px; height: auto;
 }
-.free-check { width: 32px; height: 32px; flex: none; color: var(--blue); }
-.free-badge-text { display: flex; flex-direction: column; align-items: stretch; min-width: 0; }
-.free-badge-text strong {
-  font-family: "Dancing Script", Georgia, cursive; font-weight: 600;
-  font-size: clamp(1.85rem, 5.6vw, 2.65rem); color: var(--navy-900);
-  letter-spacing: -.02em; line-height: 1; white-space: nowrap;
-}
-.free-swoosh { display: block; width: 100%; height: 9px; margin-top: .2rem; color: var(--blue-bright); }
+
 .hero-districts {
   list-style: none; margin: 1.5rem 0 0; padding: 0;
   display: grid; grid-template-columns: repeat(2, 1fr); gap: .5rem;
@@ -277,24 +260,6 @@ img { max-width: 100%; }
 @media (min-width: 1200px) {
   .hero-inner > * { max-width: 620px; }
 }
-
-/* ---------- Trust grid (hero) ---------- */
-.trust-grid {
-  list-style: none; margin: 1rem 0 0; padding: 0;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: .55rem;
-}
-.trust-grid li {
-  display: flex; align-items: center; justify-content: center; text-align: center; gap: .4rem;
-  padding: .6rem .45rem; border-radius: 12px;
-  background: rgba(255, 255, 255, .07);
-  border: 1px solid rgba(255, 255, 255, .17);
-  color: #fff; font-size: .7rem; font-weight: 600; line-height: 1.25;
-}
-.trust-icon { display: none; }
-.trust-icon.lira-symbol { display: grid; place-items: center; flex: none; color: var(--blue-bright); }
-.trust-icon svg { width: 19px; height: 19px; }
-.trust-icon.lira-symbol { font-size: 1.1rem; font-weight: 700; line-height: 1; }
-.trust-label { display: block; min-width: 0; }
 
 /* ---------- Sections ---------- */
 .section-head { max-width: 60ch; margin-bottom: 1.8rem; }
@@ -577,7 +542,6 @@ body { padding-bottom: 72px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .service, .cta-btn { transition: none; }
-  .free-badge, .free-badge::after,
   .hero-districts li,
   .contact-bar a::after, .cb-call svg, .cb-wa svg { animation: none; }
   .hero-districts li { opacity: 1; }
