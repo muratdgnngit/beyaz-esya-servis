@@ -55,4 +55,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://beyaz-esya-servis.pages.dev/sitemap.xml
+Sitemap: https://alpsogutmateknik.com.tr/sitemap.xml
