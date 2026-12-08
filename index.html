@@ -738,31 +738,24 @@
   </div>
 </header>
 
-<script>
-  (function () {
-    var b = document.querySelector('.brand-badge');
-    if (!b || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var r = b.getBoundingClientRect();
-    if (!r.width) return;
-    var vw = innerWidth, vh = innerHeight;
-    b.style.setProperty('--lx', (vw / 2 - (r.left + r.width / 2)).toFixed(1) + 'px');
-    b.style.setProperty('--ly', (vh / 2 - (r.top + r.height / 2)).toFixed(1) + 'px');
-    b.style.setProperty('--ls', (Math.min(vw, vh) * 0.62 / r.width).toFixed(2));
-    b.classList.add('landing');
-  })();
-</script>
+
 
 <main id="ana-icerik">
 
   <section class="hero">
     <div class="hero-bg" role="img" aria-label="Beyaz eşya teknik servisi teknisyeni cihaz üzerinde çalışırken"></div>
     <div class="wrap hero-inner">
-      <p class="hero-script">Güvenilir, Hızlı, Profesyonel Hizmet</p>
+      <p class="hero-script">
+        Güvenilir, Hızlı, Profesyonel Hizmet
+        <svg class="script-swoosh" viewBox="0 0 260 10" fill="none" aria-hidden="true"><path d="M3 7c44-4.6 108-6.2 160-5.1 32 .7 58 2.6 94 4.8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      </p>
       <h1>
         <span class="line">Espiye'de</span>
         <span class="line accent">Beyaz Eşya</span>
         <span class="line">Teknik Servisi</span>
       </h1>
+      <p class="lead">Tüm beyaz eşyalarınız için aynı gün servis, profesyonel çözümler.</p>
+
       <ul class="device-line" aria-label="Servis verdiğimiz cihazlar">
         <li>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><circle cx="12" cy="14" r="4.5"/><circle cx="12" cy="14" r="1.6"/><path d="M7 6h3"/></svg>

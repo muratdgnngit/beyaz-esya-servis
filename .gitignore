@@ -1,3 +1,8 @@
 node_modules/
 .DS_Store
 .wrangler/
+
+# yerel önizleme dosyaları
+__frame.html
+__overflow.html
+.shots/
