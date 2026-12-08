@@ -190,6 +190,8 @@ img { max-width: 100%; }
 .device-line li span { display: block; }
 
 @media (max-width: 380px) {
+  .free-badge { padding: .7rem 1.1rem .8rem .9rem; gap: .55rem; }
+  .free-check { width: 25px; height: 25px; }
   .device-line { grid-template-columns: repeat(2, 1fr); }
   .device-line li { font-size: .8rem; }
   .device-line li svg { width: 23px; height: 23px; }
