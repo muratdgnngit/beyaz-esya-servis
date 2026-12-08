@@ -93,7 +93,7 @@ img { max-width: 100%; }
 }
 
 .header-actions { display: flex; align-items: center; gap: .5rem; margin-left: auto; }
-.header-video {
+.header-call {
   display: inline-flex; align-items: center; gap: .55rem;
   padding: .62rem 1.1rem; border-radius: 999px; text-decoration: none;
   background: linear-gradient(135deg, #10427e, #1668d6);
@@ -102,7 +102,7 @@ img { max-width: 100%; }
   box-shadow: 0 6px 18px rgba(22, 104, 214, .35);
   white-space: nowrap;
 }
-.header-video svg { width: 17px; height: 17px; flex: none; }
+.header-call svg { width: 17px; height: 17px; flex: none; }
 .header-map {
   display: grid; place-items: center; flex: none;
   width: 36px; height: 36px; border-radius: 50%; text-decoration: none;
@@ -126,8 +126,8 @@ img { max-width: 100%; }
   .brand-text small { font-size: .47rem; letter-spacing: .07em; }
   .header-divider { height: 30px; }
   .header-actions { gap: .22rem; }
-  .header-video { padding: .35rem .45rem; font-size: .7rem; gap: .22rem; }
-  .header-video svg { width: 13px; height: 13px; }
+  .header-call { padding: .35rem .45rem; font-size: .7rem; gap: .22rem; }
+  .header-call svg { width: 13px; height: 13px; }
   .header-map { width: 25px; height: 25px; }
   .header-map svg { width: 12px; height: 12px; }
 }
@@ -139,8 +139,8 @@ img { max-width: 100%; }
   .brand-text strong { font-size: .74rem; }
   .brand-text small { font-size: .38rem; }
   .header-actions { gap: .12rem; }
-  .header-video { padding: .28rem .3rem; font-size: .6rem; gap: .14rem; }
-  .header-video svg { width: 11px; height: 11px; }
+  .header-call { padding: .28rem .3rem; font-size: .6rem; gap: .14rem; }
+  .header-call svg { width: 11px; height: 11px; }
   .header-map { width: 22px; height: 22px; }
   .header-map svg { width: 11px; height: 11px; }
 }
