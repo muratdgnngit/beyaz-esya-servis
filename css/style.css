@@ -201,7 +201,7 @@ img { max-width: 100%; }
       linear-gradient(0deg, rgba(6, 26, 49, .96) 0%, rgba(6, 26, 49, .82) 19%, transparent 52%),
       url("/images/hero-teknisyen.webp?v=20261208-hero2");
     background-size: 100% 100%, 100% 100%, 100% 100%, 110% auto;
-    background-position: 0 0, 0 0, 0 0, clamp(70px, 32vw, 120px) -52px;
+    background-position: 0 0, 0 0, 0 0, clamp(70px, 32vw, 120px) -82px;
   }
   .hero::before { background: none; }
   .hero { padding-top: 2.5rem; }
