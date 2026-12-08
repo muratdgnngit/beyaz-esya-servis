@@ -722,9 +722,10 @@
 
     <div class="header-actions">
       <span class="header-divider" aria-hidden="true"></span>
-      <a class="header-call" href="tel:+905365458123">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 15.5c-1.2 0-2.4-.2-3.6-.6a1 1 0 0 0-1 .2l-2.2 2.2a15.1 15.1 0 0 1-6.6-6.6l2.2-2.2a1 1 0 0 0 .2-1c-.4-1.2-.6-2.4-.6-3.6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1A17 17 0 0 0 20 21a1 1 0 0 0 1-1v-3.5a1 1 0 0 0-1-1z"/></svg>
-        0536 545 81 23
+      <a class="header-video" href="https://youtube.com/shorts/wun5i91gMc4?feature=share"
+         target="_blank" rel="noopener" aria-label="Alp Soğutma tanıtım videosunu aç">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+        Tanıtım Videosu
       </a>
       <a class="header-map" href="https://maps.app.goo.gl/iiUodZL8hPP31zNT6"
          target="_blank" rel="noopener" aria-label="Alp Soğutma konumunu haritada aç — Espiye / Giresun">
@@ -733,10 +734,6 @@
       <a class="header-map header-ig" href="https://www.instagram.com/alpsogutmaespiye"
          target="_blank" rel="noopener" aria-label="Alp Soğutma Instagram sayfasını aç">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor" stroke="none"/></svg>
-      </a>
-      <a class="header-map header-youtube" href="https://youtube.com/shorts/wun5i91gMc4?feature=share"
-         target="_blank" rel="noopener" aria-label="Alp Soğutma YouTube videosunu aç">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg>
       </a>
     </div>
   </div>
@@ -1043,31 +1040,40 @@
         <p>Alp Soğutma'nın dükkânı Espiye Merkez'de, GMK Caddesi üzerindeki Şht. Ferhat Çopur Sokak'tadır. Cihazınızı doğrudan dükkâna getirebilir, arıza tespitini ücretsiz yaptırabilirsiniz.</p>
       </header>
 
-      <div class="gallery-grid">
-        <figure>
-          <img src="/images/galeri/alp-sogutma-espiye-beyaz-esya-servisi-dukkan.webp" width="440" height="330"
-               loading="lazy" decoding="async"
-               alt="Alp Soğutma beyaz eşya teknik servisi dükkânının dış görünümü — Espiye, Giresun">
-          <figcaption>Dükkânımızın dış görünümü</figcaption>
-        </figure>
-        <figure>
-          <img src="/images/galeri/alp-sogutma-espiye-teknik-servis-girisi.webp" width="440" height="330"
-               loading="lazy" decoding="async"
-               alt="Alp Soğutma teknik servis girişi, GMK Caddesi Şht. Ferhat Çopur Sokak, Espiye">
-          <figcaption>Servis girişimiz</figcaption>
-        </figure>
-        <figure>
-          <img src="/images/galeri/alp-sogutma-beyaz-esya-tamir-bakim-tabela.webp" width="296" height="222"
-               loading="lazy" decoding="async"
-               alt="Alp Soğutma Beyaz Eşya Tamir Bakım tabelası ve teknik servis telefon numaraları">
-          <figcaption>Tabelamız</figcaption>
-        </figure>
-        <figure>
-          <img src="/images/galeri/alp-sogutma-espiye-vitrin-camasir-makinesi-buzdolabi.webp" width="320" height="240"
-               loading="lazy" decoding="async"
-               alt="Alp Soğutma vitrininde çamaşır makinesi ve buzdolabı — Espiye beyaz eşya servisi">
-          <figcaption>Vitrinimiz</figcaption>
-        </figure>
+      <div class="gallery-carousel" data-gallery role="region" aria-label="Fotoğraf galerisi" tabindex="0">
+        <button class="gallery-nav gallery-prev" type="button" data-gallery-prev aria-label="Önceki fotoğraf" aria-controls="gallery-stage">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div class="gallery-stage" id="gallery-stage">
+          <figure class="gallery-slide" data-gallery-slide>
+            <img src="/images/galeri/alp-sogutma-espiye-beyaz-esya-servisi-dukkan.webp" width="440" height="330"
+                 loading="lazy" decoding="async"
+                 alt="Alp Soğutma beyaz eşya teknik servisi dükkânının dış görünümü — Espiye, Giresun">
+            <figcaption>Dükkânımızın dış görünümü</figcaption>
+          </figure>
+          <figure class="gallery-slide" data-gallery-slide hidden>
+            <img src="/images/galeri/alp-sogutma-espiye-teknik-servis-girisi.webp" width="440" height="330"
+                 loading="lazy" decoding="async"
+                 alt="Alp Soğutma teknik servis girişi, GMK Caddesi Şht. Ferhat Çopur Sokak, Espiye">
+            <figcaption>Servis girişimiz</figcaption>
+          </figure>
+          <figure class="gallery-slide" data-gallery-slide hidden>
+            <img src="/images/galeri/alp-sogutma-beyaz-esya-tamir-bakim-tabela.webp" width="296" height="222"
+                 loading="lazy" decoding="async"
+                 alt="Alp Soğutma Beyaz Eşya Tamir Bakım tabelası ve teknik servis telefon numaraları">
+            <figcaption>Tabelamız</figcaption>
+          </figure>
+          <figure class="gallery-slide" data-gallery-slide hidden>
+            <img src="/images/galeri/alp-sogutma-espiye-vitrin-camasir-makinesi-buzdolabi.webp" width="320" height="240"
+                 loading="lazy" decoding="async"
+                 alt="Alp Soğutma vitrininde çamaşır makinesi ve buzdolabı — Espiye beyaz eşya servisi">
+            <figcaption>Vitrinimiz</figcaption>
+          </figure>
+        </div>
+        <button class="gallery-nav gallery-next" type="button" data-gallery-next aria-label="Sonraki fotoğraf" aria-controls="gallery-stage">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+        <p class="gallery-count" data-gallery-count role="status" aria-live="polite">1 / 4</p>
       </div>
     </div>
   </section>
@@ -1121,7 +1127,7 @@
               GMK Cad, Şht. Ferhat Çopur Sk. No 4,<br>
               28600 Espiye / Giresun
             </address>
-            <a class="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=40.9477989%2C38.7117191" target="_blank" rel="noopener">Yol tarifi al</a>
+            <a class="maps-link" href="https://maps.app.goo.gl/iiUodZL8hPP31zNT6" target="_blank" rel="noopener">Yol tarifi al</a>
           </dd>
 
           <dt>Telefon</dt>
@@ -1139,7 +1145,7 @@
       </div>
 
       <div class="contact-map">
-        <a class="map-load" href="https://www.google.com/maps/search/?api=1&amp;query=40.9477989%2C38.7117191"
+        <a class="map-load" href="https://maps.app.goo.gl/iiUodZL8hPP31zNT6"
            target="_blank" rel="noopener" aria-label="Alp Soğutma konumunu Google Haritalar'da aç">
           <span class="map-pin" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -1193,6 +1199,49 @@
 
 <script>
   document.getElementById('yil').textContent = new Date().getFullYear();
+
+  var gallery = document.querySelector('[data-gallery]');
+  if (gallery) {
+    var gallerySlides = Array.prototype.slice.call(gallery.querySelectorAll('[data-gallery-slide]'));
+    var galleryIndex = 0;
+    var galleryCount = gallery.querySelector('[data-gallery-count]');
+
+    function showGallerySlide(index) {
+      galleryIndex = (index + gallerySlides.length) % gallerySlides.length;
+      gallerySlides.forEach(function (slide, slideIndex) {
+        slide.hidden = slideIndex !== galleryIndex;
+      });
+      galleryCount.textContent = (galleryIndex + 1) + ' / ' + gallerySlides.length;
+    }
+
+    gallery.querySelector('[data-gallery-prev]').addEventListener('click', function () {
+      showGallerySlide(galleryIndex - 1);
+    });
+    gallery.querySelector('[data-gallery-next]').addEventListener('click', function () {
+      showGallerySlide(galleryIndex + 1);
+    });
+    gallery.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        showGallerySlide(galleryIndex - 1);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        showGallerySlide(galleryIndex + 1);
+      }
+    });
+
+    var galleryTouchStart = null;
+    var galleryStage = gallery.querySelector('.gallery-stage');
+    galleryStage.addEventListener('touchstart', function (event) {
+      if (event.touches.length === 1) galleryTouchStart = event.touches[0].clientX;
+    }, { passive: true });
+    galleryStage.addEventListener('touchend', function (event) {
+      if (galleryTouchStart === null) return;
+      var distance = event.changedTouches[0].clientX - galleryTouchStart;
+      galleryTouchStart = null;
+      if (Math.abs(distance) > 45) showGallerySlide(galleryIndex + (distance < 0 ? 1 : -1));
+    }, { passive: true });
+  }
 </script>
 
 </body>
