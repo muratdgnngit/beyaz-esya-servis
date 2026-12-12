@@ -169,36 +169,19 @@ img { max-width: 100%; }
 }
 
 /* ---------- Hero ---------- */
-.hero {
-  position: relative; overflow: hidden; isolation: isolate;
-  background: var(--navy-900);
-  padding: 1.9rem 0 2.2rem;
-}
-.hero-bg {
-  position: absolute; inset: 0; z-index: -2;
-  background-image: url("/images/hero-alp-sogutma-dukkan-kare-1400.webp");
-  background-size: 180% auto; background-position: 20% 0; background-repeat: no-repeat;
-}
-.hero::before {
-  content: ""; position: absolute; inset: 0; z-index: -1;
-  background:
-    linear-gradient(103deg, rgba(6, 26, 49, .93) 0%, rgba(6, 26, 49, .74) 34%, rgba(6, 26, 49, .3) 66%, rgba(6, 26, 49, .2) 100%),
-    linear-gradient(0deg, rgba(6, 26, 49, .92) 0%, rgba(6, 26, 49, .12) 34%);
+/* Menünün hemen altında ayrı fotoğraf: telefonda tam kare, geniş ekranda tabelayı gösteren şerit */
+.hero-photo { margin: 0; background: var(--navy-900); }
+.hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+@media (min-width: 700px) {
+  .hero-photo img { aspect-ratio: auto; height: clamp(360px, 40vw, 640px); object-position: 50% 3%; }
 }
 
-@media (min-width: 900px) {
-  .hero-bg { left: 44%; background-size: cover; background-position: 62% 32%; }
-  .hero::before {
-    background:
-      linear-gradient(95deg, var(--navy-900) 0%, var(--navy-900) 44%, rgba(6, 26, 49, .8) 55%, rgba(6, 26, 49, .18) 74%, rgba(6, 26, 49, .06) 100%);
-  }
-}
+.hero { position: relative; background: var(--navy-900); padding: 1.9rem 0 2.2rem; }
 
 .hero-inner { display: grid; gap: 2rem; }
 .hero h1 { color: #fff; margin-bottom: .8rem; }
 .hero h1 .line { display: block; }
 .hero h1 .accent { color: var(--blue-bright); }
-.hero .lead { font-size: .88rem; color: rgba(255, 255, 255, .86); max-width: 32ch; margin-bottom: 1.1rem; }
 
 .device-line {
   list-style: none; margin: 0; padding: 0; width: 100%; max-width: 560px;
@@ -216,20 +199,9 @@ img { max-width: 100%; }
 .device-line li span { display: block; }
 
 @media (max-width: 600px) {
-  .hero-bg {
-    background-image:
-      linear-gradient(90deg, rgba(6, 26, 49, .72) 0%, rgba(6, 26, 49, .58) 32%, rgba(6, 26, 49, .42) 52%, rgba(6, 26, 49, .16) 76%, rgba(6, 26, 49, .08) 100%),
-      linear-gradient(180deg, rgba(6, 26, 49, .42) 0%, rgba(6, 26, 49, .18) 20%, transparent 45%),
-      linear-gradient(0deg, rgba(6, 26, 49, .96) 0%, rgba(6, 26, 49, .82) 19%, transparent 52%),
-      url("/images/hero-alp-sogutma-dukkan-kare-800.webp");
-    background-size: 100% 100%, 100% 100%, 100% 100%, 100% auto;
-    background-position: 0 0, 0 0, 0 0, center top;
-  }
-  .hero::before { background: none; }
-  .hero { padding-top: 2.5rem; }
+  .hero { padding-top: 1.6rem; }
   .hero-inner { gap: 1.25rem; }
-  .hero h1 { margin-bottom: 16px; transform: translateY(16px); }
-  .hero .lead { margin-bottom: 0; }
+  .hero h1 { margin-bottom: 0; }
   .device-line li { padding: .65rem .3rem .6rem; font-size: .72rem; }
 }
 
@@ -336,13 +308,19 @@ img { max-width: 100%; }
   .hero-districts { grid-template-columns: repeat(4, 1fr); max-width: 640px; }
 }
 
-@media (min-width: 900px) {
-  .hero { padding: 4.2rem 0 4.6rem; }
-  .hero-inner > * { max-width: 480px; }
+@media (min-width: 601px) and (max-width: 899px) {
+  .hero-benefits { width: 100%; max-width: 560px; margin-left: 0; }
 }
 
-@media (min-width: 1200px) {
-  .hero-inner > * { max-width: 620px; }
+@media (min-width: 900px) {
+  .hero { padding: 3.2rem 0 3.6rem; }
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 560px);
+    column-gap: 3.5rem; row-gap: 1.1rem; align-items: center;
+  }
+  .hero-inner h1 { grid-column: 1; grid-row: 1 / span 2; margin: 0; }
+  .device-line { grid-column: 2; grid-row: 1; }
+  .hero-benefits { grid-column: 2; grid-row: 2; width: 100%; max-width: 560px; margin-left: 0; }
 }
 
 /* ---------- Sections ---------- */
