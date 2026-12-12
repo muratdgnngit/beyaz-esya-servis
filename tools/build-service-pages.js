@@ -7,7 +7,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://alpsogutmateknik.com.tr';
 const MODIFIED = '2026-12-12';
-const CSS_VERSION = '20261212-menu15';
+const CSS_VERSION = '20261212-menu2row';
 const home = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 
 const pick = (re, label) => {

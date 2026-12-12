@@ -116,20 +116,27 @@ img { max-width: 100%; }
   border-color: transparent;
 }
 
+/* Telefon: menü %50 büyük, iki satır (üstte logo + konum/Instagram, altta video butonu) */
 @media (max-width: 600px) {
-  .header-inner { gap: .45rem; min-height: 64px; padding: .4rem 0; }
-  .brand { gap: .45rem; }
-  .brand-badge { width: 40px; height: 40px; }
-  .brand-logo { padding: 2px; }
-  .brand-text { gap: .12rem; }
-  .brand-text strong { font-size: .88rem; }
-  .brand-text small { font-size: .47rem; letter-spacing: .07em; }
-  .header-divider { height: 30px; }
-  .header-actions { gap: .22rem; }
-  .header-call { padding: .35rem .45rem; font-size: .7rem; gap: .22rem; }
-  .header-call svg { width: 13px; height: 13px; }
-  .header-map { width: 25px; height: 25px; }
-  .header-map svg { width: 12px; height: 12px; }
+  html { scroll-padding-top: 150px; }
+  .header-inner {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-areas: "brand map ig" "call call call";
+    align-items: center; gap: .6rem .5rem; min-height: 0; padding: .55rem 0 .7rem;
+  }
+  .brand { grid-area: brand; gap: .65rem; min-width: 0; }
+  .brand-badge { width: 60px; height: 60px; }
+  .brand-logo { padding: 3px; }
+  .brand-text { gap: .18rem; }
+  .brand-text strong { font-size: 1.32rem; white-space: nowrap; }
+  .brand-text small { font-size: .7rem; letter-spacing: .07em; }
+  .header-actions { display: contents; }
+  .header-divider { display: none; }
+  .header-call { grid-area: call; justify-content: center; padding: .62rem 1rem; font-size: 1.05rem; gap: .5rem; }
+  .header-call svg { width: 20px; height: 20px; }
+  .header-map { grid-area: map; width: 38px; height: 38px; }
+  .header-ig { grid-area: ig; }
+  .header-map svg { width: 18px; height: 18px; }
 }
 
 /* Menü %50 büyük; dar tablet ekranlarında sığması için kademeli */
@@ -153,16 +160,12 @@ img { max-width: 100%; }
 }
 
 @media (max-width: 380px) {
-  .header-inner { gap: .15rem; }
-  .brand { gap: .25rem; }
-  .brand-badge { width: 36px; height: 36px; }
-  .brand-text strong { font-size: .74rem; }
-  .brand-text small { font-size: .38rem; }
-  .header-actions { gap: .12rem; }
-  .header-call { padding: .28rem .3rem; font-size: .6rem; gap: .14rem; }
-  .header-call svg { width: 11px; height: 11px; }
-  .header-map { width: 22px; height: 22px; }
-  .header-map svg { width: 11px; height: 11px; }
+  .brand { gap: .55rem; }
+  .brand-badge { width: 54px; height: 54px; }
+  .brand-text strong { font-size: 1.16rem; }
+  .brand-text small { font-size: .62rem; }
+  .header-map { width: 35px; height: 35px; }
+  .header-map svg { width: 16px; height: 16px; }
 }
 
 /* ---------- Hero ---------- */
