@@ -11,9 +11,18 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+      # Yalnızca sitenin kendi dosyaları yayınlanır; araçlar, CI ayarları ve
+      # paket dosyaları dışarıda kalır. functions/ kökten ayrıca derlenir.
+      - name: Collect site files
+        run: |
+          mkdir _site
+          git ls-files -z \
+            | grep -zvE '^(\.github/|tools/|functions/|package(-lock)?\.json$|\.gitignore$|\.assetsignore$)' \
+            | xargs -0 cp --parents -t _site
+          find _site -type f | sort
       - name: Deploy
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy . --project-name=beyaz-esya-servis
+          command: pages deploy _site --project-name=beyaz-esya-servis
