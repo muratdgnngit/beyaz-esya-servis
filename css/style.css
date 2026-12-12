@@ -116,27 +116,32 @@ img { max-width: 100%; }
   border-color: transparent;
 }
 
-/* Telefon: menü %50 büyük, iki satır (üstte logo + konum/Instagram, altta video butonu) */
+/* Telefon: menü %50 büyük, iki satır. Solda logo + isim iki satırı kaplar;
+   sağda üstte konum + Instagram, altında aynı genişlikte Video butonu. */
 @media (max-width: 600px) {
-  html { scroll-padding-top: 150px; }
+  html { scroll-padding-top: 130px; }
   .header-inner {
-    display: grid; grid-template-columns: minmax(0, 1fr) auto auto;
-    grid-template-areas: "brand map ig" "call call call";
-    align-items: center; gap: .6rem .5rem; min-height: 0; padding: .55rem 0 .7rem;
+    display: grid; grid-template-columns: minmax(0, 1fr) 40px 40px;
+    grid-template-areas: "brand map ig" "brand call call";
+    align-items: center; gap: .5rem; min-height: 0; padding: .6rem 0;
   }
-  .brand { grid-area: brand; gap: .65rem; min-width: 0; }
-  .brand-badge { width: 60px; height: 60px; }
+  .brand { grid-area: brand; align-self: stretch; gap: .6rem; min-width: 0; }
+  .brand-badge { width: 88px; height: 88px; }
   .brand-logo { padding: 3px; }
-  .brand-text { gap: .18rem; }
-  .brand-text strong { font-size: 1.32rem; white-space: nowrap; }
-  .brand-text small { font-size: .7rem; letter-spacing: .07em; }
+  /* Yazı, logo ile ikonlar arasındaki alanı tam doldurur (konteyner genişliğine göre) */
+  .brand-text { flex: 1; min-width: 0; gap: .38rem; container-type: inline-size; }
+  .brand-text strong { font-size: clamp(12px, 12.6cqi, 1.7rem); white-space: nowrap; }
+  .brand-text small { font-size: clamp(8px, 8.9cqi, 1rem); letter-spacing: .07em; line-height: 1.32; }
   .header-actions { display: contents; }
   .header-divider { display: none; }
-  .header-call { grid-area: call; justify-content: center; padding: .62rem 1rem; font-size: 1.05rem; gap: .5rem; }
-  .header-call svg { width: 20px; height: 20px; }
-  .header-map { grid-area: map; width: 38px; height: 38px; }
+  .header-call {
+    grid-area: call; justify-content: center; height: 40px; padding: 0 .4rem;
+    font-size: .98rem; gap: .32rem;
+  }
+  .header-call svg { width: 18px; height: 18px; }
+  .header-map { grid-area: map; width: 40px; height: 40px; }
   .header-ig { grid-area: ig; }
-  .header-map svg { width: 18px; height: 18px; }
+  .header-map svg { width: 19px; height: 19px; }
 }
 
 /* Menü %50 büyük; dar tablet ekranlarında sığması için kademeli */
@@ -160,12 +165,8 @@ img { max-width: 100%; }
 }
 
 @media (max-width: 380px) {
-  .brand { gap: .55rem; }
-  .brand-badge { width: 54px; height: 54px; }
-  .brand-text strong { font-size: 1.16rem; }
-  .brand-text small { font-size: .62rem; }
-  .header-map { width: 35px; height: 35px; }
-  .header-map svg { width: 16px; height: 16px; }
+  .brand { gap: .5rem; }
+  .brand-badge { width: 80px; height: 80px; }
 }
 
 /* ---------- Hero ---------- */
