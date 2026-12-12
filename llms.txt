@@ -11,17 +11,19 @@
 
 ## Hizmetler
 
-- Çamaşır makinesi tamiri
-- Bulaşık makinesi tamiri
-- Kurutma makinesi tamiri
-- Buzdolabı tamiri
-- Fırın ve ocak tamiri
-- Kombi bakımı ve servisi
-- Klima montajı, bakımı ve gaz dolumu
-- Küçük ev aletleri tamiri
-- İkinci el beyaz eşya alımı ve satışı
-- Soğuk hava deposu montajı, bakımı ve onarımı
-- Kasap teşhir dolabı ve ticari soğutucu montajı, bakımı ve onarımı
+Her hizmetin Espiye, Tirebolu, Yağlıdere ve Güce için ayrı bir sayfası vardır.
+
+- [Çamaşır makinesi tamiri](https://alpsogutmateknik.com.tr/camasir-makinesi-tamiri/)
+- [Bulaşık makinesi tamiri](https://alpsogutmateknik.com.tr/bulasik-makinesi-tamiri/)
+- [Kurutma makinesi tamiri](https://alpsogutmateknik.com.tr/kurutma-makinesi-tamiri/)
+- [Buzdolabı tamiri](https://alpsogutmateknik.com.tr/buzdolabi-tamiri/)
+- [Fırın ve ocak tamiri](https://alpsogutmateknik.com.tr/firin-tamiri/)
+- [Kombi bakımı ve servisi](https://alpsogutmateknik.com.tr/kombi-servisi/)
+- [Klima montajı, bakımı ve gaz dolumu](https://alpsogutmateknik.com.tr/klima-servisi/)
+- [Küçük ev aletleri tamiri](https://alpsogutmateknik.com.tr/kucuk-ev-aletleri-tamiri/)
+- [İkinci el beyaz eşya alımı ve satışı](https://alpsogutmateknik.com.tr/ikinci-el-beyaz-esya-alim-satim/)
+- [Soğuk hava deposu montajı, bakımı ve onarımı](https://alpsogutmateknik.com.tr/soguk-hava-deposu-servisi/)
+- [Kasap teşhir dolabı ve ticari soğutucu montajı, bakımı ve onarımı](https://alpsogutmateknik.com.tr/kasap-dolabi-tamiri/)
 
 ## Bağlantılar
 
