@@ -1,7 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://alpsogutmateknik.com.tr/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/galeri/alp-sogutma-espiye-beyaz-esya-servisi-dukkan.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/logo.png</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/bulasik-makinesi.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/buzdolabi.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/camasir-makinesi.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/firin.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/ikinci-el.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/kasap-dolabi.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/klima.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/kombi.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/kucuk-ev-aletleri.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/kurutma-makinesi.webp</image:loc></image:image>
+    <image:image><image:loc>https://alpsogutmateknik.com.tr/images/hizmetler/soguk-hava-deposu.webp</image:loc></image:image>
   </url>
 </urlset>
