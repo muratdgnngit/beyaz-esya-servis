@@ -132,6 +132,26 @@ img { max-width: 100%; }
   .header-map svg { width: 12px; height: 12px; }
 }
 
+/* Menü %50 büyük; dar tablet ekranlarında sığması için kademeli */
+@media (min-width: 640px) {
+  .brand-text strong, .brand-text small { white-space: nowrap; }
+}
+@media (min-width: 680px) {
+  html { scroll-padding-top: 102px; }
+  .header-inner { min-height: 86px; }
+  .brand, .header-actions { zoom: 1.1; }
+}
+@media (min-width: 780px) {
+  html { scroll-padding-top: 116px; }
+  .header-inner { min-height: 100px; }
+  .brand, .header-actions { zoom: 1.28; }
+}
+@media (min-width: 900px) {
+  html { scroll-padding-top: 132px; }
+  .header-inner { min-height: 117px; gap: 1.35rem; }
+  .brand, .header-actions { zoom: 1.5; }
+}
+
 @media (max-width: 380px) {
   .header-inner { gap: .15rem; }
   .brand { gap: .25rem; }
