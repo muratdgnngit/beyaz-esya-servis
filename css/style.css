@@ -131,7 +131,7 @@ img { max-width: 100%; }
   /* Yazı, logo ile ikonlar arasındaki alanı tam doldurur (konteyner genişliğine göre) */
   .brand-text { flex: 1; min-width: 0; gap: .38rem; container-type: inline-size; }
   .brand-text strong { font-size: clamp(12px, 12.6cqi, 1.7rem); white-space: nowrap; }
-  .brand-text small { font-size: clamp(8px, 8.9cqi, 1rem); letter-spacing: .07em; line-height: 1.32; }
+  .brand-text small { font-size: clamp(7px, 6.6cqi, .9rem); letter-spacing: .06em; line-height: 1.4; white-space: nowrap; }
   .header-actions { display: contents; }
   .header-divider { display: none; }
   .header-call {
